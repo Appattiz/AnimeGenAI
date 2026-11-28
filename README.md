@@ -1,0 +1,2 @@
+# AnimeGenAI
+AI Anime Generator
