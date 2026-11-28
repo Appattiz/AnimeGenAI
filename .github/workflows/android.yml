@@ -44,8 +44,7 @@ jobs:
           """
 
           if "compileOptions {" not in s:
-              s = s.replace("android {", "android {\\n" + settings, 1)
-
+              s = s.replace("android {", "android {\n" + settings, 1)
           p.write_text(s)
           PY
 
